@@ -1,0 +1,78 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Palette — warm earth + sage green */
+  --cream:       #F7F3EE;
+  --cream-dark:  #EDE7DC;
+  --parchment:   #E8DDD0;
+  --sage:        #6B8C6B;
+  --sage-dark:   #4A6741;
+  --sage-light:  #D4E4CC;
+  --sage-pale:   #EAF2E5;
+  --terracotta:  #C4714A;
+  --terra-light: #F5E8DF;
+  --amber:       #D4993A;
+  --amber-light: #FBF0DC;
+  --forest:      #2D4A2D;
+  --ink:         #2A2520;
+  --muted:       #8A7E72;
+  --border:      rgba(107,140,107,0.2);
+  --border-mid:  rgba(107,140,107,0.35);
+
+  /* Status */
+  --fresh:        #4A8C4A;
+  --fresh-bg:     #EAF4EA;
+  --soon:         #C4993A;
+  --soon-bg:      #FBF4DC;
+  --expired:      #B84444;
+  --expired-bg:   #FAE8E8;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 4px rgba(42,37,32,0.08);
+  --shadow-md: 0 4px 16px rgba(42,37,32,0.10);
+  --shadow-lg: 0 8px 32px rgba(42,37,32,0.12);
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--parchment); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--sage-light); }
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+button { cursor: pointer; font-family: var(--font-body); }
+input, select, textarea { font-family: var(--font-body); }
+a { text-decoration: none; color: inherit; }
+
+/* ── Utility ─────────────────────────────────────────────── */
+.sr-only {
+  position: absolute; width:1px; height:1px;
+  padding:0; margin:-1px; overflow:hidden;
+  clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
